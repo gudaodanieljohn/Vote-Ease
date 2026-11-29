@@ -1,2 +1,0 @@
-import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.*;
-class OrganizationTest { @Test void getters(){Organization o=new Organization(2,"IT Society","Course");assertEquals(2,o.getOrganizationId());assertEquals("IT Society",o.getOrganizationName());assertEquals("Course",o.getOrganizationType());} @Test void viewElectionRuns(){assertDoesNotThrow(()->new Organization(2,"IT Society","Course").viewElection());} @Test void blankValuesCurrentlyAccepted(){assertEquals("",new Organization(0,"","").getOrganizationName());} }

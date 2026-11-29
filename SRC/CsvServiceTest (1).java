@@ -1,2 +1,0 @@
-import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.*;
-class CsvServiceTest { @Test void constructs(){assertNotNull(new CsvService());} @Test void methodsRun(){CsvService s=new CsvService();assertDoesNotThrow(()->s.importStudents("students.csv"));assertDoesNotThrow(s::validateRows);assertDoesNotThrow(()->s.exportResults(1));} @Test void nullPathCurrentlyAccepted(){assertDoesNotThrow(()->new CsvService().importStudents(null));} }
