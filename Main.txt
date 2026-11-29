@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        showMenu();
+    }
+
+    public static void showMenu() {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("--- Vote Ease ---");
+        System.out.println("1. Vote");
+        System.out.println("2. Exit");
+        System.out.print("Choose: ");
+
+        int choice = scanner.nextInt();
+
+        if (choice == 1) {
+            System.out.println("Voting started...");
+            System.out.println("Thank you for voting!");
+        } else {
+            System.out.println("Thank you. Goodbye!");
+        }
+
+        scanner.close();
+    }
+}
