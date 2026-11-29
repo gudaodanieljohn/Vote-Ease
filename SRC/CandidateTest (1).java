@@ -1,0 +1,2 @@
+import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.*;
+class CandidateTest { @Test void getters(){Candidate c=new Candidate(10,"Ana Cruz","President");assertEquals(10,c.getCandidateId());assertEquals("Ana Cruz",c.getCandidateName());assertEquals("President",c.getPosition());} @Test void badBlankValuesAreCurrentlyAccepted(){Candidate c=new Candidate(0,"","");assertEquals("",c.getCandidateName());assertEquals("",c.getPosition());} }
