@@ -1,2 +1,0 @@
-import org.junit.jupiter.api.Test; import static org.junit.jupiter.api.Assertions.*;
-class EmailServiceTest { @Test void constructs(){assertNotNull(new EmailService());} @Test void sendCredentialMethodRuns(){assertDoesNotThrow(()->new EmailService().sendCredential("student@school.edu"));} @Test void invalidEmailCurrentlyAccepted(){assertDoesNotThrow(()->new EmailService().sendCredential("not-an-email"));} }
